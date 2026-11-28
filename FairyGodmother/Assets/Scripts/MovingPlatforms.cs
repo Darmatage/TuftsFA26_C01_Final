@@ -6,10 +6,13 @@ public class MovingPlatform : MonoBehaviour
     public Transform pointA;
     public Transform pointB;
     public float speed = 3f;
-    public float waitTime = 0.5f; // Pause duration at each end
+    public float waitTime = 0.5f;
 
     private Vector3 targetPos;
+    private Vector3 lastPlatformPos;
     private float waitTimer;
+
+    private Rigidbody playerRb;
 
     void Start()
     {
@@ -21,45 +24,51 @@ public class MovingPlatform : MonoBehaviour
         {
             targetPos = pointB.position;
         }
+        lastPlatformPos = transform.position;
     }
 
-    void FixedUpdate()
+    void Update()
     {
         if (pointA == null || pointB == null) return;
 
-        // Pause briefly when reaching a waypoint
         if (waitTimer > 0f)
         {
-            waitTimer -= Time.fixedDeltaTime;
-            return;
+            waitTimer -= Time.deltaTime;
+        }
+        else
+        {
+            transform.position = Vector3.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
+
+            if (Vector3.Distance(transform.position, targetPos) < 0.01f)
+            {
+                targetPos = (targetPos == pointB.position) ? pointA.position : pointB.position;
+                waitTimer = waitTime;
+            }
         }
 
-        // Move smoothly toward the current target waypoint
-        transform.position = Vector3.MoveTowards(transform.position, targetPos, speed * Time.fixedDeltaTime);
+        Vector3 platformDelta = transform.position - lastPlatformPos;
+        lastPlatformPos = transform.position;
 
-        // Switch target once the platform arrives
-        if (Vector3.Distance(transform.position, targetPos) < 0.01f)
+        // Move the Player's Rigidbody smoothly along with the platform
+        if (playerRb != null && platformDelta != Vector3.zero)
         {
-            targetPos = (targetPos == pointB.position) ? pointA.position : pointB.position;
-            waitTimer = waitTime;
+            playerRb.MovePosition(playerRb.position + platformDelta);
         }
     }
 
-    // Attach the Player to the platform so they move with it
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            other.transform.SetParent(transform);
+            playerRb = other.GetComponent<Rigidbody>();
         }
     }
 
-    // Detach the Player when they jump or walk off
     void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && other.GetComponent<Rigidbody>() == playerRb)
         {
-            other.transform.SetParent(null);
+            playerRb = null;
         }
     }
 }

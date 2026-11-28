@@ -2,88 +2,61 @@ using UnityEngine;
 
 public class Camera3DLERP : MonoBehaviour
 {
-    private Transform target;
-    public float smoother = 5f;
-    public Vector3 offset = new Vector3(4, 2, 0); // Sets starting angle and distance
+    [Header("Target & Offset")]
+    public Transform target; // Drag your Player here
+    public Vector3 offset = new Vector3(4f, 2f, 0f);
+    public float smoothSpeed = 15f;
 
-    [Header("Mouse Orbit Settings")]
+    [Header("Mouse Orbit")]
     public float mouseSensitivity = 3f;
     public float minPitch = -20f;
-    public float maxPitch = 75f;
-    public bool holdRightClickToOrbit = false; // Check this if you want a visible cursor for UI
+    public float maxPitch = 65f;
+    public bool holdRightClickToOrbit = false;
 
-    [Header("Scroll Zoom Settings")]
-    public float zoomSpeed = 5f;
-    public float zoomSmoothing = 10f;
+    [Header("Scroll Zoom")]
+    public float zoomSpeed = 4f;
     public float minDistance = 2f;
     public float maxDistance = 12f;
 
     private float yaw;
     private float pitch;
     private float currentDistance;
-    private float targetDistance;
 
     void Start()
     {
-        GameObject playerObj = GameObject.FindWithTag("Player");
-        if (playerObj != null)
-        {
-            target = playerObj.GetComponent<Transform>();
-        }
-
-        // Convert your initial offset into distance and starting orbit angles
-        currentDistance = Mathf.Clamp(offset.magnitude, minDistance, maxDistance);
-        targetDistance = currentDistance;
-
-        if (offset.magnitude > 0.001f)
-        {
-            Vector3 initialAngles = Quaternion.LookRotation(-offset.normalized).eulerAngles;
-            yaw = initialAngles.y;
-            pitch = (initialAngles.x > 180f) ? initialAngles.x - 360f : initialAngles.x;
-        }
-
-        if (!holdRightClickToOrbit)
-        {
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
-        }
+        // Set initial distance and angles from your starting offset
+        currentDistance = offset.magnitude;
+        Vector3 dir = offset.normalized;
+        yaw = Mathf.Atan2(dir.x, dir.z) * Mathf.Rad2Deg;
+        pitch = Mathf.Asin(Mathf.Clamp(dir.y, -0.99f, 0.99f)) * Mathf.Rad2Deg;
     }
 
+    // LateUpdate runs right after Update(), guaranteeing the platform and player have already moved
     void LateUpdate()
     {
         if (target == null) return;
 
-        // 1. Handle Mouse Orbit using built-in Input Manager
-        bool canOrbit = !holdRightClickToOrbit || Input.GetMouseButton(1);
-        if (canOrbit)
+        // 1. Handle Mouse Orbit
+        if (!holdRightClickToOrbit || Input.GetMouseButton(1))
         {
-            float mouseX = Input.GetAxis("Mouse X");
-            float mouseY = Input.GetAxis("Mouse Y");
-
-            yaw += mouseX * mouseSensitivity;
-            pitch -= mouseY * mouseSensitivity;
+            yaw += Input.GetAxis("Mouse X") * mouseSensitivity;
+            pitch -= Input.GetAxis("Mouse Y") * mouseSensitivity;
             pitch = Mathf.Clamp(pitch, minPitch, maxPitch);
         }
 
-        // 2. Handle Scroll Wheel Zoom using built-in Input Manager
-        float scrollInput = Input.GetAxis("Mouse ScrollWheel");
-        if (Mathf.Abs(scrollInput) > 0.001f)
+        // 2. Handle Scroll Wheel Zoom
+        float scroll = Input.GetAxis("Mouse ScrollWheel");
+        if (Mathf.Abs(scroll) > 0.001f)
         {
-            targetDistance -= scrollInput * zoomSpeed;
-            targetDistance = Mathf.Clamp(targetDistance, minDistance, maxDistance);
+            currentDistance = Mathf.Clamp(currentDistance - scroll * zoomSpeed, minDistance, maxDistance);
         }
 
-        // Smoothly interpolate toward the target zoom distance
-        currentDistance = Mathf.Lerp(currentDistance, targetDistance, zoomSmoothing * Time.deltaTime);
-
-        // Calculate the rotated and zoomed offset around the player
+        // 3. Calculate desired camera position in world space (ignores platform rotation)
         Quaternion rotation = Quaternion.Euler(pitch, yaw, 0f);
-        Vector3 rotatedOffset = rotation * new Vector3(0f, 0f, -currentDistance);
+        Vector3 desiredPosition = target.position + rotation * (Vector3.back * currentDistance);
 
-        Vector3 newPos = target.position + rotatedOffset;
-        Vector3 smPos = Vector3.Lerp(transform.position, newPos, smoother * Time.deltaTime);
-        transform.position = smPos;
-
-        transform.LookAt(target);
+        // 4. Smoothly move camera and look at the player
+        transform.position = Vector3.Lerp(transform.position, desiredPosition, smoothSpeed * Time.deltaTime);
+        transform.LookAt(target.position + Vector3.up * 1f);
     }
 }
