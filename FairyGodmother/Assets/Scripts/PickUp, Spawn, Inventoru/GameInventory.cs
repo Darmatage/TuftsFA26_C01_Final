@@ -39,6 +39,8 @@ public class GameInventory : MonoBehaviour
     readonly Dictionary<string, InventorySlotUI> slotById = new Dictionary<string, InventorySlotUI>();
     PlayerBuffs playerBuffs;
 
+    public static event System.Action<string> ItemClicked;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -180,6 +182,11 @@ public class GameInventory : MonoBehaviour
     {
         counts.Clear();
         if (slotById.Count > 0) RefreshDisplay();
+    }
+
+    public void ClickItem(string id)
+    {
+        ItemClicked?.Invoke(id);
     }
 
 }

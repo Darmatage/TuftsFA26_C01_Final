@@ -711,6 +711,13 @@ MonoBehaviour:
   pressTtext: {fileID: 853612865}
   doorGuide: {fileID: 1168943841}
   levelIndex: 2
+  inventory: {fileID: 1147706866}
+  potionObject: {fileID: 4480060330899041021}
+  requiredItems:
+  - level3item1
+  - level3item2
+  - level3finish
+  winSceneName: WinScene
 --- !u!1 &797681686 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2645939886953341057, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
@@ -1112,6 +1119,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 484476467}
     m_Modifications:
+    - target: {fileID: 3235374253216043825, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: itemDefinitions.Array.data[1].buffDuration
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3235374253216043825, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: itemDefinitions.Array.data[1].buffMultiplier
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_Name
       value: Inventory
@@ -2087,6 +2102,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PotionRoomEnv
       objectReference: {fileID: 0}
+    - target: {fileID: 9197110421727185612, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
+      propertyPath: m_Name
+      value: FINAL POTION
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2098,6 +2117,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
+--- !u!1 &4480060330899041021 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9197110421727185612, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
+  m_PrefabInstance: {fileID: 4480060330899041020}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
