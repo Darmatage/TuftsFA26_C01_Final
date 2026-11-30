@@ -389,6 +389,22 @@ MonoBehaviour:
     buffMultiplier: 2
     buffDuration: 10
     ingredient: 1
+  - id: level3item1
+    displayName: Item 1
+    icon: {fileID: 0}
+    usable: 0
+    buffType: 0
+    buffMultiplier: 2
+    buffDuration: 10
+    ingredient: 1
+  - id: level3item2
+    displayName: Item 2
+    icon: {fileID: 0}
+    usable: 0
+    buffType: 0
+    buffMultiplier: 2
+    buffDuration: 10
+    ingredient: 1
 --- !u!1 &5653103263819767960
 GameObject:
   m_ObjectHideFlags: 0
@@ -692,7 +708,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2965498324535933319}
   m_HandleRect: {fileID: 4076625523997396638}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:

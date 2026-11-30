@@ -13,6 +13,18 @@ public class GameHandler : MonoBehaviour
     private bool isPaused = false;
     public GameObject pauseMenu;
 
+    //STATIC STUFF TO KEEP TRACK OF PROGRESS
+    public const int LevelCount = 3;
+
+
+    public static bool[] orderReceived = new bool[LevelCount];
+    public static bool[] platformerCompleted = new bool[LevelCount];
+
+    public static void ResetProgress()
+    {
+        orderReceived = new bool[LevelCount];
+        platformerCompleted = new bool[LevelCount];
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -22,6 +34,7 @@ public class GameHandler : MonoBehaviour
 
                 pauseMenu.SetActive(false);
             }
+        pauseMenu.SetActive(false);
     }
 
     // Update is called once per frame
@@ -53,6 +66,7 @@ public class GameHandler : MonoBehaviour
 
 
     public void StartGame() {
+        ResetProgress();
         UnityEngine.SceneManagement.SceneManager.LoadScene("PotionRoom3");
     }
 
