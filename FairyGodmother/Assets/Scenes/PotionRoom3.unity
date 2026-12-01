@@ -720,7 +720,7 @@ MonoBehaviour:
   - level3item2
   - level3finish
   winSceneName: WinScene
-  skipToMixing: 1
+  skipToMixing: 0
 --- !u!1 &797681686 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2645939886953341057, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
