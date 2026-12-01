@@ -6,6 +6,7 @@ public class PlayerMove3D : MonoBehaviour
 {
     Animator anim;
     Rigidbody rb;
+    PlayerBuffs buffs;
     public Transform cam;
 
     [Header("Movement & Jump")]
@@ -15,13 +16,14 @@ public class PlayerMove3D : MonoBehaviour
     private float turnSmoothVelocity;
 
     [Header("Ground Check")]
-    public float groundCheckDistance = 1.1f; // Adjust if your player's pivot is at their feet (use 0.2f) or center (use 1.1f)
-    public LayerMask groundLayer = ~0; // Checks all layers by default
+    public float groundCheckDistance = 1.1f;
+    public LayerMask groundLayer = ~0;
 
     void Start()
     {
         anim = gameObject.GetComponentInChildren<Animator>();
         rb = gameObject.GetComponent<Rigidbody>();
+        buffs = gameObject.GetComponent<PlayerBuffs>();
         if (cam == null)
         {
             cam = GameObject.FindWithTag("MainCamera").GetComponent<Transform>();
@@ -30,11 +32,15 @@ public class PlayerMove3D : MonoBehaviour
 
     void Update()
     {
-        // 1. Handle Jump (preserves upward Y velocity!)
+        // Apply active 15-second buffs from PlayerBuffs
+        float currentJump = jumpForce * (buffs != null ? buffs.JumpMultiplier : 1f);
+        float currentSpeed = speed * (buffs != null ? buffs.SpeedMultiplier : 1f);
+
+        // 1. Handle Jump
         if (Input.GetButtonDown("Jump") && IsGrounded())
         {
             Vector3 vel = rb.linearVelocity;
-            vel.y = jumpForce;
+            vel.y = currentJump;
             rb.linearVelocity = vel;
         }
 
@@ -50,12 +56,11 @@ public class PlayerMove3D : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, angle, 0f);
 
             Vector3 moveDir = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
-            rb.MovePosition(rb.position + moveDir * speed * Time.deltaTime);
+            rb.MovePosition(rb.position + moveDir * currentSpeed * Time.deltaTime);
             anim.SetBool("Walk", true);
         }
         else
         {
-            // ONLY stop horizontal X/Z sliding—keep Y velocity so jumping and gravity work!
             rb.linearVelocity = new Vector3(0f, rb.linearVelocity.y, 0f);
             rb.angularVelocity = Vector3.zero;
             anim.SetBool("Walk", false);
@@ -64,7 +69,6 @@ public class PlayerMove3D : MonoBehaviour
 
     bool IsGrounded()
     {
-        // Cast a short ray straight down, ignoring trigger colliders
         return Physics.Raycast(transform.position + Vector3.up * 0.1f, Vector3.down, groundCheckDistance, groundLayer, QueryTriggerInteraction.Ignore);
     }
 }
