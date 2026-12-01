@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
 using System.Collections.Generic;
+using System.Collections;
 
 public class Level3Order : MonoBehaviour
 {
@@ -12,6 +13,8 @@ public class Level3Order : MonoBehaviour
     public GameObject guideText;
     public GameObject pressTtext;
     public GameObject doorGuide;
+    public TMP_Text clickIngT;
+    public GameObject clickIngGO;
 
     public int levelIndex;
 
@@ -20,6 +23,9 @@ public class Level3Order : MonoBehaviour
     public GameObject potionObject;                    
     public string[] requiredItems = { "level3item1", "level3item2", "level3finish" }; 
     public string winSceneName = "WinScene";
+
+    [Header("Testing")]
+    public bool skipToMixing = false;
 
     Phase phase;
     enum Phase { TakeOrder, WaitingForItems, Mixing, Done }
@@ -34,10 +40,21 @@ public class Level3Order : MonoBehaviour
 
     void Start()
     {
+        //***for testing***
+        if (skipToMixing)
+        {
+            GameHandler.orderReceived[levelIndex] = true;
+            GameHandler.platformerCompleted[levelIndex] = true;
+
+            foreach (var id in requiredItems)
+                GameInventory.AddCount(id, 1);
+        }
+
         textObject.SetActive(false);
         guideText.SetActive(true);
         pressTtext.SetActive(false);
         doorGuide.SetActive(false);
+        clickIngGO.SetActive(false);
 
         if (potionObject) potionObject.SetActive(false);
 
@@ -135,7 +152,9 @@ public class Level3Order : MonoBehaviour
     {
         mixingActive = true;
         pressTtext.SetActive(false);
-        dialogueText.text = "Click the ingredients in your inventory to add them!";
+        textObject.SetActive(false);
+        clickIngGO.SetActive(true);
+        //dialogueText.text = "Click the ingredients in your inventory to add them!";
         //UpdateMixStatus();
 
         if (!inventory.InvIsOpen) inventory.OpenCloseInventory();
@@ -149,12 +168,12 @@ public class Level3Order : MonoBehaviour
 
         if (System.Array.IndexOf(requiredItems, id) < 0)
         {
-            dialogueText.text = "That doesn't belong in this potion!";
+            clickIngT.text = "That doesn't belong in this potion!";
             return;
         }
         if (added.Contains(id))
         {
-            dialogueText.text = "Already added that one.";
+            clickIngT.text = "Already added that one.";
             return;
         }
         if (!inventory.TryRemove(id, 1)) return;
@@ -172,12 +191,30 @@ public class Level3Order : MonoBehaviour
         phase = Phase.Done;
 
         if (potionObject) potionObject.SetActive(true);
-        dialogueText.text = "The potion is ready! Press T.";
-        pressTtext.SetActive(true);
+        clickIngT.text = "The potion is ready! Press T.";
+        // pressTtext.SetActive(true);
 
-        if (inventory.InvIsOpen) inventory.OpenCloseInventory();
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
+        if (Input.GetKeyDown(KeyCode.T))
+        {
+            pressTtext.SetActive(true);
+            textObject.SetActive(true);
+            dialogueText.text = "Thank You! See you next time!";
+
+            if (inventory.InvIsOpen) inventory.OpenCloseInventory();
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+
+            StartCoroutine(FinishAfterDelay());
+
+        }
+    }
+
+    IEnumerator FinishAfterDelay()
+    {
+        yield return new WaitForSeconds(3f);
+
+        mixingActive = false;
+        phase = Phase.Done;
     }
 
     // void UpdateMixStatus()

@@ -31,7 +31,8 @@ public class Level3Handler : MonoBehaviour
         if (GameInventory.HasItem(item1id))
         {
             item1text.SetActive(true);
-        } else if (GameInventory.HasItem(item2id))
+        }
+        if (GameInventory.HasItem(item2id))
         {
             item2text.SetActive(true);
         }
