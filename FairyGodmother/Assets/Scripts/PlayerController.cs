@@ -4,6 +4,7 @@ using Unity.Cinemachine;
 public class PlayerController : MonoBehaviour
 {
     private CinemachineCamera cameraFreeLook;
+    private PlayerBuffs playerBuffs; // Reference to PlayerBuffs on the Player
 
     public float moveSpeed = 5f;
     public float runSpeed = 8f;
@@ -43,6 +44,7 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        playerBuffs = GetComponent<PlayerBuffs>();
 
         cameraFreeLook = GameObject.FindWithTag("Freelook")
             .GetComponent<CinemachineCamera>();
@@ -57,10 +59,11 @@ public class PlayerController : MonoBehaviour
             Input.GetAxisRaw("Vertical")
         ).normalized;
 
-        // Jump
+        // Jump (multiplied by PlayerBuffs.JumpMultiplier!)
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
-            rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
+            float jumpMult = (playerBuffs != null) ? playerBuffs.JumpMultiplier : 1f;
+            rb.AddForce(Vector3.up * (jumpForce * jumpMult), ForceMode.Impulse);
 
             isGrounded = false;
 
@@ -120,7 +123,6 @@ public class PlayerController : MonoBehaviour
     // Detect movement input
     public void HandleMovement()
     {
-
         if (airBoostTimer > 0f)
         {
             airBoostTimer -= Time.fixedDeltaTime;
@@ -159,15 +161,17 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Horizontal movement
+    // Horizontal movement (multiplied by PlayerBuffs.SpeedMultiplier!)
     void HandleHorizontalMovement(Vector3 adjustedDirection)
     {
         float speed = Input.GetKey(KeyCode.LeftShift)
             ? runSpeed
             : moveSpeed;
 
+        float speedMult = (playerBuffs != null) ? playerBuffs.SpeedMultiplier : 1f;
+
         Vector3 newVelocity =
-            adjustedDirection * (speed * dashVelocity);
+            adjustedDirection * (speed * speedMult * dashVelocity);
 
         rb.linearVelocity = new Vector3(
             newVelocity.x,
@@ -224,7 +228,7 @@ public class PlayerController : MonoBehaviour
     {
         if (rb.linearVelocity.y > 0.1f)
             return;
-            
+
         foreach (ContactPoint contact in collision.contacts)
         {
             // Only detect surfaces underneath the player

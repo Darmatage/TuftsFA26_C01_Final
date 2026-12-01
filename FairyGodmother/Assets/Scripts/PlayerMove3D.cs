@@ -32,7 +32,7 @@ public class PlayerMove3D : MonoBehaviour
 
     void Update()
     {
-        // Apply active 15-second buffs from PlayerBuffs
+        // Reads the active 15-second buffs from PlayerBuffs on your Player!
         float currentJump = jumpForce * (buffs != null ? buffs.JumpMultiplier : 1f);
         float currentSpeed = speed * (buffs != null ? buffs.SpeedMultiplier : 1f);
 

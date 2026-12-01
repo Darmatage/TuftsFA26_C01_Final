@@ -59,6 +59,12 @@ public class PlayerBuffs : MonoBehaviour
         SpeedMultiplier = speed;
         JumpMultiplier = jump;
     }
-
+    public void ClearAllBuffs()
+    {
+        active.Clear();
+        SpeedMultiplier = 1f;
+        JumpMultiplier = 1f;
+        Debug.Log("All buffs cleared on death!");
+    }
 
 }

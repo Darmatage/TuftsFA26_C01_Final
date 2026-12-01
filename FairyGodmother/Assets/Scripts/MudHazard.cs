@@ -10,6 +10,17 @@ public class MudHazard : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
 
+        // 1. Clear any active jump or speed power-ups on the Player
+        PlayerBuffs playerBuffs = other.GetComponent<PlayerBuffs>();
+        if (playerBuffs != null)
+        {
+            playerBuffs.ClearAllBuffs();
+        }
+
+        // 2. Respawn all collected buff pickups back in their original spots
+        DirectBuffPickup.RespawnAllPickups();
+
+        // 3. Respawn player at checkpoint (or reload scene if no CheckpointManager exists)
         if (CheckpointManager.Instance != null)
         {
             CheckpointManager.Instance.Respawn();
