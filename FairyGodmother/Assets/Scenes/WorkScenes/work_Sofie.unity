@@ -7346,6 +7346,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 979469769840056093, guid: b8d82d5146c31ff4aa562d45d895827c, type: 3}
+      propertyPath: sceneToLoad
+      value: PotionRoom1
+      objectReference: {fileID: 0}
     - target: {fileID: 1053451544141852317, guid: b8d82d5146c31ff4aa562d45d895827c, type: 3}
       propertyPath: m_Name
       value: EndingDoor

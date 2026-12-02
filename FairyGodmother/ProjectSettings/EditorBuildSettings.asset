@@ -29,6 +29,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/PotionRoom3.unity
     guid: edef89ead0a5a7f48b27a923d9a58b28
+  - enabled: 1
+    path: Assets/Scenes/PotionRoom1.unity
+    guid: 12db8692708ce7348aeb63acefd17151
+  - enabled: 1
+    path: Assets/Scenes/WorkScenes/work_Sofie.unity
+    guid: b23ca58a0cb40dc4d935c280e137a4d0
   - enabled: 0
     path: Assets/Scenes/PotionRoom.unity
     guid: 20ae5e80f21e6044d8a3a6869f590984
