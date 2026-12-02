@@ -30,10 +30,10 @@ public class GameHandler : MonoBehaviour
     void Start()
     {
         player = GameObject.FindWithTag("Player");
-            if (player != null) {
+            // if (player != null) {
 
-                pauseMenu.SetActive(false);
-            }
+            //     pauseMenu.SetActive(false);
+            // }
         pauseMenu.SetActive(false);
     }
 

@@ -6,6 +6,7 @@ public class LevelsStarter : MonoBehaviour
 {
     public GameObject level3Starter;
     public GameObject level1Starter;
+    public GameObject level2Starter;
 
     void OnCollisionEnter(Collision other)
     {
@@ -19,6 +20,12 @@ public class LevelsStarter : MonoBehaviour
         {
             Debug.Log("loading level 1");
             SceneManager.LoadScene("work_Sofie");
+        }
+
+        if (other.gameObject == level2Starter)
+        {
+            Debug.Log("loading level 2");
+            SceneManager.LoadScene("DaviLevel");
         }
     }
 }

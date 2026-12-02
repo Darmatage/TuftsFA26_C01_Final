@@ -719,7 +719,7 @@ MonoBehaviour:
   - level3item1
   - level3item2
   - level3finish
-  winSceneName: PotionRoom3
+  winSceneName: PotionRoom2
   skipToMixing: 0
 --- !u!1 &797681686 stripped
 GameObject:

@@ -288,6 +288,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelsStarter
   level3Starter: {fileID: 1548725055}
   level1Starter: {fileID: 1870617251}
+  level2Starter: {fileID: 506968306}
 --- !u!1 &172742537
 GameObject:
   m_ObjectHideFlags: 0
@@ -1095,6 +1096,59 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bdb09047f4adcc848915cd2367e0b4f0, type: 3}
   m_PrefabInstance: {fileID: 471008590}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &506968306
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 506968307}
+  - component: {fileID: 506968308}
+  m_Layer: 0
+  m_Name: level2Starter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &506968307
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506968306}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -12.44, y: 0.91, z: -18.68}
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1820515965}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &506968308
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506968306}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3.2635994, y: 1, z: 3.6994448}
+  m_Center: {x: 0.11899185, y: 0, z: -0.6773505}
 --- !u!1 &560291138 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 7ceb03b421b2af64aab1cb809ec158c4, type: 3}
@@ -2097,6 +2151,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f74673d288758b540ba9ac429c8fe4ff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1870617252}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f74673d288758b540ba9ac429c8fe4ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 506968307}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: -2331986720359856962, guid: f74673d288758b540ba9ac429c8fe4ff, type: 3}
       insertIndex: -1
