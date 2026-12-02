@@ -67,7 +67,7 @@ public class GameHandler : MonoBehaviour
 
     public void StartGame() {
         ResetProgress();
-        UnityEngine.SceneManagement.SceneManager.LoadScene("PotionRoom3");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("PotionRoom1");
     }
 
     public void MainMenu() {
