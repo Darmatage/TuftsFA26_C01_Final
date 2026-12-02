@@ -229,7 +229,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8245013297833498052, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -239,6 +239,11 @@ PrefabInstance:
 --- !u!224 &440197311 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1600418961943274589, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+  m_PrefabInstance: {fileID: 440197310}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &440197312 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8245013297833498052, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
   m_PrefabInstance: {fileID: 440197310}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &442762912
@@ -531,6 +536,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 1147706866}
+    - target: {fileID: 3020532418335837617, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
+      propertyPath: pauseMenu
+      value: 
+      objectReference: {fileID: 440197312}
     - target: {fileID: 3286049800037982909, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
       propertyPath: m_Name
       value: GameHandler

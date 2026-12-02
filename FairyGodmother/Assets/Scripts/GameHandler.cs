@@ -116,6 +116,10 @@ public class GameHandler : MonoBehaviour
 
     public void RestartLevel()
     {
+        Time.timeScale = 1f;
+        isPaused = false;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         //SceneManager.LoadScene("PotionRoom3");
     }
