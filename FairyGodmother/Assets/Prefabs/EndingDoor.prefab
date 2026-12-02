@@ -125,4 +125,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94c0f0786a1f4e34ba7ee4c32a8793ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EndLevel3
-  sceneToLoad: GameplayScene
+  sceneToLoad: PotionRoom2
+  levelIndex: 1
