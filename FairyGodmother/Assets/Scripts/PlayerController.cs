@@ -60,14 +60,19 @@ public class PlayerController : MonoBehaviour
         ).normalized;
 
         // Jump (multiplied by PlayerBuffs.JumpMultiplier!)
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             float jumpMult = (playerBuffs != null) ? playerBuffs.JumpMultiplier : 1f;
+
+            rb.linearVelocity = new Vector3(
+                rb.linearVelocity.x,
+                0f,
+                rb.linearVelocity.z
+            );
+
             rb.AddForce(Vector3.up * (jumpForce * jumpMult), ForceMode.Impulse);
 
             isGrounded = false;
-
-            // Stop following platform when jumping
             currentPlatform = null;
         }
 
