@@ -26,7 +26,10 @@ public class Checkpoint : MonoBehaviour
         Transform point = spawnPoint != null ? spawnPoint : transform;
         CheckpointManager.Instance.SetCheckpoint(point.position, point.rotation);
 
-        if (reachedVfx != null) reachedVfx.Play();
+        if (reachedVfx != null)
+        {
+            Instantiate(reachedVfx, transform.position, transform.rotation);
+        }
         //if (reachedSound != null) reachedSound.Play();
     }
 }

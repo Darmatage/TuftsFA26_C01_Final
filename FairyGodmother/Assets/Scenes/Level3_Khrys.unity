@@ -3064,6 +3064,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7942603963135166253, guid: 61821550b0a59734ba495cf264b948b0, type: 3}
+      propertyPath: reachedVfx
+      value: 
+      objectReference: {fileID: 6302475925902651600, guid: 538f6683f711edc45a477275560c411e, type: 3}
+    - target: {fileID: 7942603963135166253, guid: 61821550b0a59734ba495cf264b948b0, type: 3}
       propertyPath: spawnPoint
       value: 
       objectReference: {fileID: 1288347096}
@@ -3557,6 +3561,10 @@ PrefabInstance:
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_Name
       value: Inventory
+      objectReference: {fileID: 0}
+    - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4076625523997396638, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_AnchorMax.x
@@ -6866,6 +6874,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7942603963135166253, guid: 61821550b0a59734ba495cf264b948b0, type: 3}
+      propertyPath: reachedVfx
+      value: 
+      objectReference: {fileID: 6302475925902651600, guid: 538f6683f711edc45a477275560c411e, type: 3}
+    - target: {fileID: 7942603963135166253, guid: 61821550b0a59734ba495cf264b948b0, type: 3}
       propertyPath: spawnPoint
       value: 
       objectReference: {fileID: 479169581}
@@ -8027,6 +8039,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7942603963135166253, guid: 61821550b0a59734ba495cf264b948b0, type: 3}
+      propertyPath: reachedVfx
+      value: 
+      objectReference: {fileID: 6302475925902651600, guid: 538f6683f711edc45a477275560c411e, type: 3}
     - target: {fileID: 7942603963135166253, guid: 61821550b0a59734ba495cf264b948b0, type: 3}
       propertyPath: spawnPoint
       value: 
