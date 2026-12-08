@@ -17,12 +17,15 @@ public class Level3Order : MonoBehaviour
     public GameObject clickIngGO;
 
     public int levelIndex;
+    public GameObject loadingText;
 
     [Header("Mixing")]
     public GameInventory inventory;  
     public GameObject potionObject;                    
     public string[] requiredItems = { "level3item1", "level3item2", "level3finish" }; 
     public string winSceneName = "WinScene";
+    public string nextSceneName;      //set in the Inspector for levels 1 and 2
+    bool finishing = false;
 
     [Header("Testing")]
     public bool skipToMixing = false;
@@ -55,6 +58,7 @@ public class Level3Order : MonoBehaviour
         pressTtext.SetActive(false);
         doorGuide.SetActive(false);
         clickIngGO.SetActive(false);
+        if (loadingText) loadingText.SetActive(false);
 
         if (potionObject) potionObject.SetActive(false);
 
@@ -117,7 +121,7 @@ public class Level3Order : MonoBehaviour
                 if (!mixingActive) StartMixing();
                 break;
             case Phase.Done:
-                SceneManager.LoadScene(winSceneName);
+                if (!finishing) StartCoroutine(FinishAfterDelay());
                 break;
         }
     }
@@ -192,34 +196,40 @@ public class Level3Order : MonoBehaviour
 
         if (potionObject) potionObject.SetActive(true);
         clickIngT.text = "The potion is ready! Press T.";
-        // pressTtext.SetActive(true);
-
-        if (Input.GetKeyDown(KeyCode.T))
-        {
-            pressTtext.SetActive(true);
-            textObject.SetActive(true);
-            dialogueText.text = "Thank You! See you next time!";
-
-            if (inventory.InvIsOpen) inventory.OpenCloseInventory();
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
-
-            StartCoroutine(FinishAfterDelay());
-
-        }
     }
 
     IEnumerator FinishAfterDelay()
     {
+        finishing = true;
+
+        clickIngGO.SetActive(false);
+        pressTtext.SetActive(false);
+        textObject.SetActive(true);
+        dialogueText.text = "Thank you! See you next time!";
+
+        if (inventory.InvIsOpen) inventory.OpenCloseInventory();
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+
         yield return new WaitForSeconds(3f);
 
-        mixingActive = false;
-        phase = Phase.Done;
-    }
+        // levelIndex is 0-based, so level 3 = index 2
+        if (levelIndex >= GameHandler.LevelCount - 1)
+        {
+            // last level: go straight to the win scene, no loading text
+            SceneManager.LoadScene(winSceneName);
+        }
+        else
+        {
+            textObject.SetActive(false);   // hide the "Thank you" dialogue
 
-    // void UpdateMixStatus()
-    // {
-    //     if (mixStatusText)
-    //         mixStatusText.text = $"Mixed {added.Count}/{requiredItems.Length}";
-    // }
+            if (loadingText)
+            {
+                loadingText.gameObject.SetActive(true);
+            }
+
+            yield return new WaitForSeconds(1f);   // let the player read it
+            SceneManager.LoadScene(nextSceneName);
+        }
+    }
 }
