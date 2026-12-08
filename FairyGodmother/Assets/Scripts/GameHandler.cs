@@ -21,6 +21,24 @@ public class GameHandler : MonoBehaviour
     public static bool[] platformerCompleted = new bool[LevelCount];
     public static string lastLevelScene;
 
+    [Header("Audio")]
+    public AudioSource sfxSource;
+    public AudioClip clickSound;
+    public float loadDelay = 3f;   // how long to let the click play before changing scenes
+
+    void PlayClick()
+    {
+        if (sfxSource && clickSound)
+            sfxSource.PlayOneShot(clickSound);
+    }
+
+    IEnumerator LoadAfterClick(string sceneName)
+    {
+        PlayClick();
+        yield return new WaitForSecondsRealtime(loadDelay);
+        SceneManager.LoadScene(sceneName);
+    }
+
     public static void LoadLoseScene()
     {
         lastLevelScene = SceneManager.GetActiveScene().name;
@@ -78,12 +96,12 @@ public class GameHandler : MonoBehaviour
 
     public void StartGame() {
         ResetProgress();
-        UnityEngine.SceneManagement.SceneManager.LoadScene("PotionRoom1");
+        StartCoroutine(LoadAfterClick("PotionRoom1"));
     }
 
     public void MainMenu() {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("MainMenu");
+        StartCoroutine(LoadAfterClick("MainMenu"));
     }
 
     public void QuitGame() {
@@ -95,11 +113,12 @@ public class GameHandler : MonoBehaviour
     }
 
     public void Credits() {
-        SceneManager.LoadScene("Credits");
+        StartCoroutine(LoadAfterClick("Credits"));
     }
 
     public void PauseGame()
     {
+        PlayClick();
         pauseMenu.SetActive(true);
         Time.timeScale = 0f;
         isPaused = true;
@@ -110,6 +129,7 @@ public class GameHandler : MonoBehaviour
 
     public void ResumeGame()
     {
+        PlayClick();
         //time needs to be set to 1 before setting pauseMenu Active
         Time.timeScale = 1f;
         isPaused = false;
@@ -131,7 +151,7 @@ public class GameHandler : MonoBehaviour
         isPaused = false;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        StartCoroutine(LoadAfterClick(SceneManager.GetActiveScene().name));
         //SceneManager.LoadScene("PotionRoom3");
     }
 
@@ -140,9 +160,12 @@ public class GameHandler : MonoBehaviour
         Time.timeScale = 1f;
         isPaused = false;
 
-        if (!string.IsNullOrEmpty(lastLevelScene))
-            SceneManager.LoadScene(lastLevelScene);
-        else
-            SceneManager.LoadScene("PotionRoom1"); // fallback
+        // if (!string.IsNullOrEmpty(lastLevelScene))
+        //     SceneManager.LoadScene(lastLevelScene);
+        // else
+        //     SceneManager.LoadScene("PotionRoom1"); // fallback
+
+        string target = !string.IsNullOrEmpty(lastLevelScene) ? lastLevelScene : "PotionRoom1";
+        StartCoroutine(LoadAfterClick(target));
     }
 }
