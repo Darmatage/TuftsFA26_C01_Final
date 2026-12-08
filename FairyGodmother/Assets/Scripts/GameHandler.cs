@@ -19,7 +19,14 @@ public class GameHandler : MonoBehaviour
 
     public static bool[] orderReceived = new bool[LevelCount];
     public static bool[] platformerCompleted = new bool[LevelCount];
+    public static string lastLevelScene;
 
+    public static void LoadLoseScene()
+    {
+        lastLevelScene = SceneManager.GetActiveScene().name;
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("LoseScene"); // must match your lose scene's exact name
+    }
     public static void ResetProgress()
     {
         orderReceived = new bool[LevelCount];
@@ -34,14 +41,15 @@ public class GameHandler : MonoBehaviour
 
             //     pauseMenu.SetActive(false);
             // }
-        pauseMenu.SetActive(false);
+        if (pauseMenu != null)
+            pauseMenu.SetActive(false);
     }
 
     // Update is called once per frame
     void Update()
     {
         //manage pause
-        if (Input.GetKeyDown(KeyCode.P))
+        if (pauseMenu != null && Input.GetKeyDown(KeyCode.P))
         {
             if (isPaused) {
                 ResumeGame();
@@ -51,16 +59,19 @@ public class GameHandler : MonoBehaviour
         }
 
         //manage inventory
-        if (Input.GetKeyDown(KeyCode.I))
-            inventory.OpenCloseInventory();
-
-        if (Input.GetKeyDown(KeyCode.K))
+        if (inventory != null)
         {
-            inventory.InventoryAdd("apple");
-            Debug.Log("apple added");
-        } else if (Input.GetKeyDown(KeyCode.O)){
-            inventory.InventoryAdd("wood");
-            Debug.Log("wood added");
+            if (Input.GetKeyDown(KeyCode.I))
+                inventory.OpenCloseInventory();
+
+            // if (Input.GetKeyDown(KeyCode.K))
+            // {
+            //     inventory.InventoryAdd("apple");
+            //     Debug.Log("apple added");
+            // } else if (Input.GetKeyDown(KeyCode.O)){
+            //     inventory.InventoryAdd("wood");
+            //     Debug.Log("wood added");
+            // }
         }
     }
 
@@ -122,5 +133,16 @@ public class GameHandler : MonoBehaviour
         Cursor.visible = false;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         //SceneManager.LoadScene("PotionRoom3");
+    }
+
+    public void RetryLastLevel()
+    {
+        Time.timeScale = 1f;
+        isPaused = false;
+
+        if (!string.IsNullOrEmpty(lastLevelScene))
+            SceneManager.LoadScene(lastLevelScene);
+        else
+            SceneManager.LoadScene("PotionRoom1"); // fallback
     }
 }

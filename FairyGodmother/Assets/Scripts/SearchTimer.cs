@@ -33,7 +33,8 @@ public class DelayedAction1 : MonoBehaviour {
                         Debug.Log("Lost");       //can be replaced with the desired commands
                         timerDisplay.text= "time's up";
                         startSearch = false;
-                        UnityEngine.SceneManagement.SceneManager.LoadScene("LoseScene");
+                        //UnityEngine.SceneManagement.SceneManager.LoadScene("LoseScene");
+                        GameHandler.LoadLoseScene();
                     }
               }
        }
