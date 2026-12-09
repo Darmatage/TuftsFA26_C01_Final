@@ -5,7 +5,8 @@ using UnityEngine;
 //This script goes onto the Player object
 public class PlayerFly : MonoBehaviour {
 
-    //public Animator anim;
+    public Animator animWing1;
+    public Animator animWing2;
     private Rigidbody rb;
     public float flyForce = 20f;
     public bool isAlive = true;
@@ -13,6 +14,7 @@ public class PlayerFly : MonoBehaviour {
     public static bool flyEnergyEnough = true;
     public float groundPos = 0;
     public float jumpForce;
+    public AudioSource flapSound;
 
     //SoundFX:
     //public AudioSource[] flySFXs;
@@ -29,6 +31,7 @@ public class PlayerFly : MonoBehaviour {
         if ((Input.GetButtonDown("Jump")) && (canFly) && (isAlive)) {
             Fly();
         }
+
     }
 
     public void Fly(){
@@ -42,7 +45,14 @@ public class PlayerFly : MonoBehaviour {
             flySFXs[flyNum].Play();
         }
     */
-         //anim.SetBool("Fly", true);
+         animWing1.SetBool("Flap", true);
+         animWing2.SetBool("Flap", true);
+
+         if (flapSound != null){
+            if (!flapSound.isPlaying){
+                flapSound.Play();
+            }
+        }
 
         //manage dropping:
         StopCoroutine(BirdDrop());
@@ -64,6 +74,8 @@ public class PlayerFly : MonoBehaviour {
         canFly = false;
         yield return new WaitForSeconds(2f);
         canFly = true;
+        animWing1.SetBool("Flap", false);
+        animWing2.SetBool("Flap", false);
     }
 
 }
