@@ -43,9 +43,15 @@ public class InventorySlotUI : MonoBehaviour, IPointerClickHandler, IBeginDragHa
         if (currentCount <= 0) return;
 
         if (eventData.button == PointerEventData.InputButton.Left)
+        {
+            inventory.PlayClickSound();
             inventory.ClickItem(itemId);
+        }
         else if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            inventory.PlayClickSound();
             inventory.UseItem(itemId);
+        }
     }
 
     //CHECK IF WORKS, SHOULD BE DRAGGABLE, NEED TO ADD EXTRA STUFF

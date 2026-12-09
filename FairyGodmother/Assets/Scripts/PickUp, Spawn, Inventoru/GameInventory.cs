@@ -31,6 +31,10 @@ public class GameInventory : MonoBehaviour
     public bool InvIsOpen = false;
     public bool openOnPickup = false;
     public bool showEmptySlots = false;
+
+    [Header("Audio")]
+    public AudioSource sfxSource;
+    public AudioClip clickClip;
     
     [Header("Items in the game")]
     public List<ItemDefinition> itemDefinitions = new List<ItemDefinition>();
@@ -75,6 +79,12 @@ public class GameInventory : MonoBehaviour
     void Update()
     {
         
+    }
+
+    public void PlayClickSound()
+    {
+        if (sfxSource && clickClip)
+            sfxSource.PlayOneShot(clickClip);
     }
 
     //double checks each ingredient and quantity
