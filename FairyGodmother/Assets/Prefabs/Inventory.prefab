@@ -298,7 +298,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &5612960066340613785
 Transform:
   m_ObjectHideFlags: 0
@@ -341,17 +341,17 @@ MonoBehaviour:
     icon: {fileID: 0}
     usable: 1
     buffType: 1
-    buffMultiplier: 4
+    buffMultiplier: 2
     buffDuration: 5
-    ingredient: 1
+    ingredient: 0
   - id: pixie dust
     displayName: Pixie Dust
     icon: {fileID: 0}
     usable: 1
     buffType: 0
-    buffMultiplier: 0
-    buffDuration: 0
-    ingredient: 1
+    buffMultiplier: 2
+    buffDuration: 5
+    ingredient: 0
   - id: level3finish
     displayName: Secret3
     icon: {fileID: 0}
@@ -359,6 +359,22 @@ MonoBehaviour:
     buffType: 1
     buffMultiplier: 0
     buffDuration: 0
+    ingredient: 1
+  - id: level3item1
+    displayName: Item 1
+    icon: {fileID: 0}
+    usable: 0
+    buffType: 0
+    buffMultiplier: 2
+    buffDuration: 10
+    ingredient: 1
+  - id: level3item2
+    displayName: Item 2
+    icon: {fileID: 0}
+    usable: 0
+    buffType: 0
+    buffMultiplier: 2
+    buffDuration: 10
     ingredient: 1
   - id: dress
     displayName: Dress
@@ -371,37 +387,53 @@ MonoBehaviour:
   - id: pumpkin
     displayName: Pumpkin
     icon: {fileID: 0}
-    usable: 1
+    usable: 0
     buffType: 0
     buffMultiplier: 2
     buffDuration: 10
     ingredient: 1
-  - id: golden thread
-    displayName: Golden Thread
+  - id: glass slipper
+    displayName: Glass Slipper
     icon: {fileID: 0}
     usable: 0
     buffType: 0
     buffMultiplier: 2
     buffDuration: 10
     ingredient: 1
-  - id: thread
-    displayName: Thread
+  - id: weed
+    displayName: Weed
     icon: {fileID: 0}
     usable: 0
     buffType: 0
     buffMultiplier: 2
     buffDuration: 10
     ingredient: 1
-  - id: level3item1
-    displayName: Item 1
+  - id: scissors
+    displayName: Scissors
     icon: {fileID: 0}
     usable: 0
     buffType: 0
     buffMultiplier: 2
     buffDuration: 10
     ingredient: 1
-  - id: level3item2
-    displayName: Item 2
+  - id: coffee
+    displayName: Coffee Beans
+    icon: {fileID: 0}
+    usable: 0
+    buffType: 0
+    buffMultiplier: 2
+    buffDuration: 10
+    ingredient: 1
+  - id: sword
+    displayName: Sword
+    icon: {fileID: 0}
+    usable: 0
+    buffType: 0
+    buffMultiplier: 2
+    buffDuration: 10
+    ingredient: 1
+  - id: final pixie dust
+    displayName: Pixie Dust
     icon: {fileID: 0}
     usable: 0
     buffType: 0

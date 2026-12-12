@@ -126,7 +126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0976fae6de7c4344c9febaf1f16b7723, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
-  itemId: wood
+  itemId: pixie dust
   amount: 1
 --- !u!1001 &36062353158789816
 PrefabInstance:

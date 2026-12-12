@@ -832,9 +832,9 @@ MonoBehaviour:
   inventory: {fileID: 1147706866}
   potionObject: {fileID: 4480060330899041021}
   requiredItems:
-  - level3item1
-  - level3item2
-  - level3finish
+  - coffee
+  - sword
+  - final pixie dust
   winSceneName: WinScene
   nextSceneName: 
   skipToMixing: 0
