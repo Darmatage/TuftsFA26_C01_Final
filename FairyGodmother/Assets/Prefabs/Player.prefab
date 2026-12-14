@@ -569,6 +569,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7507aaf6f3a9c3a469287ace8ea227b1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerBuffs
+  messages: {fileID: 7279803928188851642}
 --- !u!114 &7279803928188851642
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -583,6 +584,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPickup
   inventory: {fileID: 0}
   pickupSound: {fileID: 6288636111825905715}
+  messagePanel: {fileID: 0}
+  messageText: {fileID: 0}
+  messageDuration: 2
 --- !u!114 &6961060203942925598
 MonoBehaviour:
   m_ObjectHideFlags: 0
