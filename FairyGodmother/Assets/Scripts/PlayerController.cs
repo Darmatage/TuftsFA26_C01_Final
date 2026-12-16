@@ -15,6 +15,9 @@ public class PlayerController : MonoBehaviour
     public float airBoostSpeed = 14f;
     public float airBoostDuration = 0.25f;
 
+    public float jumpCooldown = 0.3f;
+    float lastJumpTime = -10f;
+
     bool hasAirBoosted;
     float airBoostTimer;
     Vector3 airBoostDirection;
@@ -45,6 +48,7 @@ public class PlayerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
         playerBuffs = GetComponent<PlayerBuffs>();
+        rb.freezeRotation = true;
 
         cameraFreeLook = GameObject.FindWithTag("Freelook")
             .GetComponent<CinemachineCamera>();
@@ -60,18 +64,14 @@ public class PlayerController : MonoBehaviour
         ).normalized;
 
         // Jump (multiplied by PlayerBuffs.JumpMultiplier!)
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded && Time.time >= lastJumpTime + jumpCooldown)
         {
             float jumpMult = (playerBuffs != null) ? playerBuffs.JumpMultiplier : 1f;
 
-            rb.linearVelocity = new Vector3(
-                rb.linearVelocity.x,
-                0f,
-                rb.linearVelocity.z
-            );
-
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
             rb.AddForce(Vector3.up * (jumpForce * jumpMult), ForceMode.Impulse);
 
+            lastJumpTime = Time.time;
             isGrounded = false;
             currentPlatform = null;
         }
