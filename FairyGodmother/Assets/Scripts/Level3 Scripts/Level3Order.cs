@@ -27,6 +27,15 @@ public class Level3Order : MonoBehaviour
     public string nextSceneName;      //set in the Inspector for levels 1 and 2
     bool finishing = false;
 
+    [Header("Dialogue")]
+    public string[] orderDialogue =
+    {
+        "Is the Fairy Godmother home? I need her help! Oh, it is just you. Well, I do not have much time, I need to find a way to get to the ball tonight! My sisters have ripped up my dress and I have nothing to wear and no way to get there! Can you help me?",
+        "ITEMS: Dress, pumpkin, glass slipper",
+        "Hurry, I don't have all day!",
+        "Gotcha!"
+    };
+
     [Header("Testing")]
     public bool skipToMixing = false;
 
@@ -90,7 +99,7 @@ public class Level3Order : MonoBehaviour
         switch (phase)
         {
             case Phase.TakeOrder:
-                dialogueText.text = "I want to order something and for that you need to find item 1, item 2 and item 3";
+                dialogueText.text = orderDialogue[0];
                 pressTtext.SetActive(true);
                 break;
             case Phase.WaitingForItems:
@@ -138,14 +147,16 @@ public class Level3Order : MonoBehaviour
 
     void HandleOrderDialogue()
     {
-        if (dialogueIndex == 0)
+        dialogueIndex++;
+
+        if (dialogueIndex < orderDialogue.Length)
         {
-            dialogueText.text = "Gotcha!";
-            dialogueIndex = 1;
+            dialogueText.text = orderDialogue[dialogueIndex];
         }
         else
         {
             textObject.SetActive(false);
+            pressTtext.SetActive(false);
             doorGuide.SetActive(true);
             GameHandler.orderReceived[levelIndex] = true;
             phase = Phase.WaitingForItems;
