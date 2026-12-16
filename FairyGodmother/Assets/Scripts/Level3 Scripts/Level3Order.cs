@@ -22,7 +22,7 @@ public class Level3Order : MonoBehaviour
     [Header("Mixing")]
     public GameInventory inventory;  
     public GameObject potionObject;                    
-    public string[] requiredItems = { "level3item1", "level3item2", "level3finish" }; 
+    public string[] requiredItems = { "coffee", "sword", "final pixie dust" }; 
     public string winSceneName = "WinScene";
     public string nextSceneName;      //set in the Inspector for levels 1 and 2
     bool finishing = false;
@@ -35,6 +35,7 @@ public class Level3Order : MonoBehaviour
         "Hurry, I don't have all day!",
         "Gotcha!"
     };
+    public string finishDialogue = "The potion is ready! Thank you so much! Press T to continue.";
 
     [Header("Testing")]
     public bool skipToMixing = false;
@@ -57,9 +58,13 @@ public class Level3Order : MonoBehaviour
         {
             GameHandler.orderReceived[levelIndex] = true;
             GameHandler.platformerCompleted[levelIndex] = true;
+            StartCoroutine(GiveTestItems());
+        }
 
-            foreach (var id in requiredItems)
-                GameInventory.AddCount(id, 1);
+        if (GameHandler.platformerCompleted[levelIndex])
+        {
+            phase = Phase.Mixing;
+            guideText.GetComponentInChildren<TMP_Text>().text = "Approach the princess and the mixing table to mix.";
         }
 
         textObject.SetActive(false);
@@ -87,6 +92,17 @@ public class Level3Order : MonoBehaviour
         }
     }
 
+    IEnumerator GiveTestItems()
+    {
+        yield return null;   // wait one frame so the inventory has initialized
+
+        foreach (var id in requiredItems)
+        {
+            bool ok = inventory.AddItem(id, 1);
+            Debug.Log("Added " + id + ": " + ok);
+        }
+    }
+
     void OnCollisionEnter(Collision other)
     {
         if (!other.gameObject.CompareTag("Player")) return;
@@ -104,14 +120,14 @@ public class Level3Order : MonoBehaviour
                 break;
             case Phase.WaitingForItems:
                 dialogueText.text = "Come back once you've found everything!";
-                pressTtext.SetActive(false);
+                pressTtext.SetActive(true);
                 break;
             case Phase.Mixing:
                 dialogueText.text = "Let's mix the potion! Press T.";
                 pressTtext.SetActive(true);
                 break;
             case Phase.Done:
-                dialogueText.text = "The potion is ready! Press T.";
+                dialogueText.text = finishDialogue;
                 pressTtext.SetActive(true);
                 break;
         }
@@ -125,6 +141,10 @@ public class Level3Order : MonoBehaviour
         {
             case Phase.TakeOrder:
                 HandleOrderDialogue();
+                break;
+            case Phase.WaitingForItems:
+                textObject.SetActive(false);
+                pressTtext.SetActive(false);
                 break;
             case Phase.Mixing:
                 if (!mixingActive) StartMixing();
@@ -206,39 +226,35 @@ public class Level3Order : MonoBehaviour
         phase = Phase.Done;
 
         if (potionObject) potionObject.SetActive(true);
-        clickIngT.text = "The potion is ready! Press T.";
+
+        //close the mixing UI and give control back
+        clickIngGO.SetActive(false);
+        if (inventory.InvIsOpen) inventory.OpenCloseInventory();
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+
+        //bring the dialogue box back with the new text
+        textObject.SetActive(true);
+        dialogueText.text = finishDialogue;
+        pressTtext.SetActive(true);
     }
 
     IEnumerator FinishAfterDelay()
     {
         finishing = true;
 
-        clickIngGO.SetActive(false);
+        textObject.SetActive(false);
         pressTtext.SetActive(false);
-        textObject.SetActive(true);
-        dialogueText.text = "Thank you! See you next time!";
 
-        if (inventory.InvIsOpen) inventory.OpenCloseInventory();
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-
-        yield return new WaitForSeconds(3f);
-
-        // levelIndex is 0-based, so level 3 = index 2
+        //levelIndex is 0-based, so level 3 = index 2
         if (levelIndex >= GameHandler.LevelCount - 1)
         {
-            // last level: go straight to the win scene, no loading text
+            // last level: go straight to the win scene
             SceneManager.LoadScene(winSceneName);
         }
         else
         {
-            textObject.SetActive(false);   // hide the "Thank you" dialogue
-
-            if (loadingText)
-            {
-                loadingText.gameObject.SetActive(true);
-            }
-
+            if (loadingText) loadingText.SetActive(true);
             yield return new WaitForSeconds(1f);   // let the player read it
             SceneManager.LoadScene(nextSceneName);
         }
