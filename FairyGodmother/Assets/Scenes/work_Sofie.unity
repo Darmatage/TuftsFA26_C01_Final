@@ -756,6 +756,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: cind dress
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bd6d17a5124e7da488a35f3506f0fe57, type: 3}
+      propertyPath: m_TagString
+      value: PickUp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1210,7 +1214,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &131826516
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3375,6 +3379,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1df5d2d636c444b4b989bbce0f663406, type: 3}
   m_PrefabInstance: {fileID: 1489548307}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &359062359 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 4d42d325a1aa7d3418b729aac6d62f06, type: 3}
+  m_PrefabInstance: {fileID: 674475075}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &369230151
 GameObject:
@@ -5885,16 +5894,45 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform_D
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 4d42d325a1aa7d3418b729aac6d62f06, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4d42d325a1aa7d3418b729aac6d62f06, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 674475079}
   m_SourcePrefab: {fileID: 100100000, guid: 4d42d325a1aa7d3418b729aac6d62f06, type: 3}
 --- !u!4 &674475076 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4d42d325a1aa7d3418b729aac6d62f06, type: 3}
   m_PrefabInstance: {fileID: 674475075}
   m_PrefabAsset: {fileID: 0}
+--- !u!64 &674475079
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 359062359}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1965703831713518589, guid: 4d42d325a1aa7d3418b729aac6d62f06, type: 3}
 --- !u!1 &699900906
 GameObject:
   m_ObjectHideFlags: 0
@@ -6364,6 +6402,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a065e70a027d4174a88a4c22085be52c, type: 3}
       propertyPath: m_Name
       value: shoe
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a065e70a027d4174a88a4c22085be52c, type: 3}
+      propertyPath: m_TagString
+      value: PickUp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11552,6 +11594,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 7279803928188851642, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
+      propertyPath: inventory
+      value: 
+      objectReference: {fileID: 326842209}
+    - target: {fileID: 7279803928188851642, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: messageText
       value: 
       objectReference: {fileID: 1072079523}
@@ -11811,15 +11857,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 315439eac41b05642a5cd888f014b0ac, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.03570938
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 315439eac41b05642a5cd888f014b0ac, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.19632995
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 315439eac41b05642a5cd888f014b0ac, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.29641914
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 315439eac41b05642a5cd888f014b0ac, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11856,6 +11902,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 315439eac41b05642a5cd888f014b0ac, type: 3}
       propertyPath: m_Name
       value: pumpkin
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 315439eac41b05642a5cd888f014b0ac, type: 3}
+      propertyPath: m_TagString
+      value: PickUp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15383,7 +15433,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1922495939
 MonoBehaviour:
   m_ObjectHideFlags: 0
