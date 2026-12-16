@@ -279,14 +279,6 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 200
-      objectReference: {fileID: 0}
-    - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -316,7 +308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -257
+      value: -400
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -365,18 +357,6 @@ PrefabInstance:
     - target: {fileID: 3610609978996283654, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.b
-      value: 0.16078432
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.g
-      value: 0.35686275
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.r
-      value: 0.08235294
       objectReference: {fileID: 0}
     - target: {fileID: 6843818361649519395, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_text
@@ -459,7 +439,7 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1280, y: 720}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -783,14 +763,6 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 200
-      objectReference: {fileID: 0}
-    - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -869,18 +841,6 @@ PrefabInstance:
     - target: {fileID: 3610609978996283654, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.b
-      value: 0.16678773
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.g
-      value: 0.3726415
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.r
-      value: 0.08788716
       objectReference: {fileID: 0}
     - target: {fileID: 6843818361649519395, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_text
@@ -1017,14 +977,6 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 200
-      objectReference: {fileID: 0}
-    - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -1054,7 +1006,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 249
+      value: 369
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1103,18 +1055,6 @@ PrefabInstance:
     - target: {fileID: 3610609978996283654, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.b
-      value: 0.16078432
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.g
-      value: 0.3647059
-      objectReference: {fileID: 0}
-    - target: {fileID: 5089316139332150961, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
-      propertyPath: m_Color.r
-      value: 0.08235294
       objectReference: {fileID: 0}
     - target: {fileID: 6843818361649519395, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_text
