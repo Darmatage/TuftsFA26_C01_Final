@@ -4004,6 +4004,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Inventory
       objectReference: {fileID: 0}
+    - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4076625523997396638, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -4895,6 +4899,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b6a9a9f198835844885e1c0a42d29ae1, type: 2}
+    - target: {fileID: -6946900446244552478, guid: 442791f68d9f83a428575cb425281329, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: -6934404292096227368, guid: 442791f68d9f83a428575cb425281329, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
