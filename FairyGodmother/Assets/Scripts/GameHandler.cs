@@ -96,11 +96,13 @@ public class GameHandler : MonoBehaviour
 
     public void StartGame() {
         ResetProgress();
+		GetComponentInChildren<MusicManager>().UpdateMusicTime();
         StartCoroutine(LoadAfterClick("PotionRoom1"));
     }
 
     public void MainMenu() {
         Time.timeScale = 1f;
+		GetComponentInChildren<MusicManager>().UpdateMusicTime();
         StartCoroutine(LoadAfterClick("MainMenu"));
     }
 
@@ -113,6 +115,7 @@ public class GameHandler : MonoBehaviour
     }
 
     public void Credits() {
+		GetComponentInChildren<MusicManager>().UpdateMusicTime();
         StartCoroutine(LoadAfterClick("Credits"));
     }
 
