@@ -24,7 +24,11 @@ public class GameHandler : MonoBehaviour
     [Header("Audio")]
     public AudioSource sfxSource;
     public AudioClip clickSound;
-    public float loadDelay = 3f;   // how long to let the click play before changing scenes
+    public float loadDelay;   // how long to let the click play before changing scenes
+
+	void Awake(){
+		loadDelay = clickSound.length;
+	}
 
     void PlayClick()
     {
