@@ -10,6 +10,7 @@ TagManager:
   - Freelook
   - LevelFinish
   - PickUp
+  - PauseMenuSlider
   layers:
   - Default
   - TransparentFX
