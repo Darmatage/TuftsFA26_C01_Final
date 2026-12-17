@@ -3805,6 +3805,7 @@ GameObject:
   - component: {fileID: 385689809}
   - component: {fileID: 385689808}
   - component: {fileID: 385689813}
+  - component: {fileID: 385689814}
   m_Layer: 0
   m_Name: DeadlyMud
   m_TagString: Untagged
@@ -3917,6 +3918,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69581e8aebfe33a49b9d6c73c5d6b5b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MudHazard
+--- !u!114 &385689814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 385689807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef945538ca4ae7b4eb691618be6051a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Scroll_Mud
+  scrollSpeed: {x: 0, y: -0.1}
 --- !u!1 &387835167
 GameObject:
   m_ObjectHideFlags: 0
