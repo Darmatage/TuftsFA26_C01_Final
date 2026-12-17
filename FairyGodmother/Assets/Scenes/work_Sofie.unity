@@ -9000,6 +9000,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Helper text
       objectReference: {fileID: 0}
+    - target: {fileID: 321339033802909068, guid: d13bdab3103f8924ca7c4debce3f8e8e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1662858397273879016, guid: d13bdab3103f8924ca7c4debce3f8e8e, type: 3}
       propertyPath: m_Name
       value: text
@@ -9078,11 +9082,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3998542063761450062, guid: d13bdab3103f8924ca7c4debce3f8e8e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -430
+      value: -438
       objectReference: {fileID: 0}
     - target: {fileID: 3998542063761450062, guid: d13bdab3103f8924ca7c4debce3f8e8e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -263
+      value: -286
       objectReference: {fileID: 0}
     - target: {fileID: 3998542063761450062, guid: d13bdab3103f8924ca7c4debce3f8e8e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
