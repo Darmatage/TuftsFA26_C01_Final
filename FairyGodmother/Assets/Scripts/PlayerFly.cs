@@ -78,4 +78,10 @@ public class PlayerFly : MonoBehaviour {
         animWing2.SetBool("Flap", false);
     }
 
+	//this codee is for the flight cooldown: every time we hit the ground, allow energy to be reclaimed
+	void OnCollisionEnter (Collision other){
+		PlayerFlight_UI_Timer.grounded = true;
+		//Debug.Log("PlayerFly told PlayerFlight_UI_Timer that grounded = " + PlayerFlight_UI_Timer.grounded);
+	}
+
 }
