@@ -207,6 +207,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2230351982903788832, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1646797161}
+    - target: {fileID: 2230351982903788832, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: QuitGame
+      objectReference: {fileID: 0}
+    - target: {fileID: 3040090032340681741, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1646797161}
+    - target: {fileID: 3040090032340681741, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ResumeGame
+      objectReference: {fileID: 0}
+    - target: {fileID: 3824815165641808634, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1646797161}
+    - target: {fileID: 3824815165641808634, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MainMenu
+      objectReference: {fileID: 0}
     - target: {fileID: 5888855643393606258, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1
