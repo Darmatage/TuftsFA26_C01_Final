@@ -338,7 +338,7 @@ MonoBehaviour:
   itemDefinitions:
   - id: apple
     displayName: Apple
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 177898e99b37f0143bd8b3bd7f1b7fa5, type: 3}
     usable: 1
     buffType: 1
     buffMultiplier: 2
@@ -346,7 +346,7 @@ MonoBehaviour:
     ingredient: 0
   - id: pixie dust
     displayName: Pixie Dust
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 565dd4fb995ec3749a85832808b84c64, type: 3}
     usable: 1
     buffType: 0
     buffMultiplier: 2
@@ -378,7 +378,7 @@ MonoBehaviour:
     ingredient: 1
   - id: dress
     displayName: Dress
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 23358b868f72f3c4487155266aad637a, type: 3}
     usable: 0
     buffType: 1
     buffMultiplier: 0
@@ -386,7 +386,7 @@ MonoBehaviour:
     ingredient: 1
   - id: pumpkin
     displayName: Pumpkin
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 8ea707aa74f931e4ea44b92904819ef1, type: 3}
     usable: 0
     buffType: 0
     buffMultiplier: 2
@@ -434,7 +434,7 @@ MonoBehaviour:
     ingredient: 1
   - id: final pixie dust
     displayName: Pixie Dust
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 565dd4fb995ec3749a85832808b84c64, type: 3}
     usable: 0
     buffType: 0
     buffMultiplier: 2
