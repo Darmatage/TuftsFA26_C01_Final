@@ -2911,11 +2911,11 @@ MonoBehaviour:
   winSceneName: WinScene
   nextSceneName: 
   orderDialogue:
-  - Is the Fairy Godmother home? I need her help! Oh, it is just you. Well, I do
-    not have much time, I need to find a way to get to the ball tonight! My sisters
-    have ripped up my dress and I have nothing to wear and no way to get there! Can
-    you help me?
-  - 'ITEMS: Dress, pumpkin, glass slipper'
+  - "Yawn\u2026 is there a good fairy here? I need to reverse a curse that was placed
+    on me as a child by an evil fairy\u2026 if I can\u2019t find something soon,
+    my whole kingdom will fall asleep. And to make matters worse, a dragon approaches
+    my castle from the east! Is there anything you can do? "
+  - 'ITEMS: Awake potion (coffee beans, pixie dust), sword'
   - Hurry, I don't have all day!
   - Gotcha!
   finishDialogue: "Wow, I\u2019m feeling more awake already! Now all that\u2019s

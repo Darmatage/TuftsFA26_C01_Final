@@ -281,11 +281,11 @@ MonoBehaviour:
   winSceneName: WinScene
   nextSceneName: PotionRoom3
   orderDialogue:
-  - Is the Fairy Godmother home? I need her help! Oh, it is just you. Well, I do
-    not have much time, I need to find a way to get to the ball tonight! My sisters
-    have ripped up my dress and I have nothing to wear and no way to get there! Can
-    you help me?
-  - 'ITEMS: Dress, pumpkin, glass slipper'
+  - "I don\u2019t have much time, but someone told me I could find a good fairy here?
+    I\u2019ve managed to escape my tower for now, but the witch will be back soon
+    and I need a more permanent solution! Can you make a potion to let me escape?
+    All this hair is only slowing me down, too\u2026 "
+  - 'Speed potion (rampion weed, pixie dust), scissors '
   - Hurry, I don't have all day!
   - Gotcha!
   finishDialogue: "Thank you so much! I can\u2019t wait to be rid of the witch forever! "
