@@ -4075,7 +4075,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1885225474310992145, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: jumpForce
-      value: 3.5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6961060203942925598, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: flyForce
@@ -4083,7 +4083,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6961060203942925598, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: jumpForce
-      value: 3.5
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7279803928188851642, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: messageText
@@ -10297,7 +10297,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b76e07c24ea921742a0eeb4d9f06a629, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.69657
+      value: -0.93
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b76e07c24ea921742a0eeb4d9f06a629, type: 3}
       propertyPath: m_LocalPosition.z
