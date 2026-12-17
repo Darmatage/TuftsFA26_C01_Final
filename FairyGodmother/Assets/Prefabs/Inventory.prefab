@@ -394,7 +394,7 @@ MonoBehaviour:
     ingredient: 1
   - id: glass slipper
     displayName: Glass Slipper
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 52b483382acc5094c869a07de891bd9f, type: 3}
     usable: 0
     buffType: 0
     buffMultiplier: 2
@@ -410,7 +410,7 @@ MonoBehaviour:
     ingredient: 1
   - id: scissors
     displayName: Scissors
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: ed52b60affd2d6047a41976bf2089968, type: 3}
     usable: 0
     buffType: 0
     buffMultiplier: 2
@@ -426,7 +426,7 @@ MonoBehaviour:
     ingredient: 1
   - id: sword
     displayName: Sword
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: a74000f6ad2c3014b83b49e910fe7229, type: 3}
     usable: 0
     buffType: 0
     buffMultiplier: 2
