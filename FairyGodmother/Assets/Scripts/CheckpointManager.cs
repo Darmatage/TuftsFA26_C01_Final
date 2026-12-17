@@ -12,6 +12,7 @@ public class CheckpointManager : MonoBehaviour
 
     private void Awake()
     {
+		player = GameObject.FindWithTag("Player").GetComponent<Transform>();
         Debug.Log($"[CheckpointManager] Player ref = '{player.name}', start position saved = {respawnPosition}", this);
         Instance = this;
 
