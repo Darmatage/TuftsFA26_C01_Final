@@ -752,6 +752,26 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: MainMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 5888855643393606258, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5888855643393606258, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6147819720669142549, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6147819720669142549, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6147819720669142549, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8245013297833498052, guid: d1ea95e1fd862494f909ccf29c73ee48, type: 3}
       propertyPath: m_Name
       value: PauseMenu
@@ -942,7 +962,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 375.00003, y: -38}
+  m_AnchoredPosition: {x: -289, y: -38}
   m_SizeDelta: {x: 500, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1176802991
@@ -974,8 +994,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4281883452
+  m_fontColor: {r: 0.23457022, g: 0.3584906, b: 0.22118193, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1115,7 +1135,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 365
+      value: -293
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1281,7 +1301,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 375, y: 204}
+  m_AnchoredPosition: {x: -288, y: 204}
   m_SizeDelta: {x: 500, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2079192638
@@ -1313,8 +1333,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4280962603
+  m_fontColor: {r: 0.1694413, g: 0.3056603, b: 0.16321106, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1441,7 +1461,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: cdb2eb99632578e46b313a43fe5b3e82, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 1a8113bfa20a01d4ebf3a432c38191ac, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

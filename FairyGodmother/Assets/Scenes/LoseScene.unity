@@ -526,7 +526,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 359
+      value: -261
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -647,7 +647,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: cdb2eb99632578e46b313a43fe5b3e82, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 1a8113bfa20a01d4ebf3a432c38191ac, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -904,7 +904,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 359, y: 48}
+  m_AnchoredPosition: {x: -256, y: 48}
   m_SizeDelta: {x: 400, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1726564316
@@ -936,8 +936,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4281421874
+  m_fontColor: {r: 0.1942332, g: 0.3132075, b: 0.19087929, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1069,7 +1069,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 359
+      value: -261
       objectReference: {fileID: 0}
     - target: {fileID: 2087902249448871483, guid: 9c6667f4905fbc84d8a9464df1da24e0, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1322,7 +1322,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 359, y: 216}
+  m_AnchoredPosition: {x: -256, y: 216}
   m_SizeDelta: {x: 500, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2079192638
@@ -1354,8 +1354,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4281485361
+  m_fontColor: {r: 0.19170526, g: 0.2830189, b: 0.19629954, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
