@@ -4241,7 +4241,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6961060203942925598, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: jumpForce
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7279803928188851642, guid: 6b1491b4703d4404b966df52c2689a17, type: 3}
       propertyPath: messageText
@@ -10380,7 +10380,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5635416528816cc43a64742bceaf710a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DelayedAction1
-  timer: 120
+  timer: 90
   startSearch: 0
   timerDisplay: {fileID: 292167851}
 --- !u!114 &1233029238 stripped
