@@ -10,6 +10,7 @@ public class GameHandler : MonoBehaviour
 {
     private GameObject player;
     public GameInventory inventory; 
+    public GameObject image;
     private bool isPaused = false;
     public GameObject pauseMenu;
 
@@ -25,6 +26,9 @@ public class GameHandler : MonoBehaviour
     public AudioSource sfxSource;
     public AudioClip clickSound;
     public float loadDelay;   // how long to let the click play before changing scenes
+
+    [Header("Cursor")]
+    public bool cursorAlwaysFree = false;
 
 	void Awake(){
 		loadDelay = clickSound.length;
@@ -86,6 +90,16 @@ public class GameHandler : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.I))
                 inventory.OpenCloseInventory();
 
+            if (inventory.InvIsOpen)
+            {
+                if (image != null)
+                    image.SetActive(inventory.InvIsOpen);
+            } else
+            {
+                if (image != null)
+                    image.SetActive(inventory.InvIsOpen);
+            }
+
             // if (Input.GetKeyDown(KeyCode.K))
             // {
             //     inventory.InventoryAdd("apple");
@@ -95,6 +109,17 @@ public class GameHandler : MonoBehaviour
             //     Debug.Log("wood added");
             // }
         }
+
+        UpdateCursor();
+    }
+
+    void UpdateCursor()
+    {
+        bool inventoryOpen = inventory != null && inventory.InvIsOpen;
+        bool unlock = cursorAlwaysFree || isPaused || inventoryOpen;
+
+        Cursor.lockState = unlock ? CursorLockMode.None : CursorLockMode.Locked;
+        Cursor.visible = unlock;
     }
 
 

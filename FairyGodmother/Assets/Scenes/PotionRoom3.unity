@@ -1949,6 +1949,10 @@ PrefabInstance:
       propertyPath: itemDefinitions.Array.data[1].buffMultiplier
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3396979517784626258, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_Name
       value: Inventory
@@ -2040,6 +2044,10 @@ PrefabInstance:
     - target: {fileID: 6557322410930217783, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_SizeDelta.y
       value: 150
+      objectReference: {fileID: 0}
+    - target: {fileID: 8694304628973652307, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3085,7 +3093,7 @@ MonoBehaviour:
   - Hurry, I don't have all day!
   finishDialogue: "Wow, I\u2019m feeling more awake already! Now all that\u2019s
     left to do is battle the dragon! "
-  skipToMixing: 1
+  skipToMixing: 0
 --- !u!65 &1738717100
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -1991,6 +1991,10 @@ PrefabInstance:
       propertyPath: itemDefinitions.Array.data[1].buffMultiplier
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3396979517784626258, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_Name
       value: Inventory
@@ -2077,6 +2081,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5612960066340613785, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8694304628973652307, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

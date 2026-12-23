@@ -1064,6 +1064,10 @@ PrefabInstance:
       propertyPath: pauseMenu
       value: 
       objectReference: {fileID: 602886567}
+    - target: {fileID: 3020532418335837617, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
+      propertyPath: cursorAlwaysFree
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3286049800037982909, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
       propertyPath: m_Name
       value: GameHandler
