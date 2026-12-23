@@ -6,7 +6,8 @@ using System.Collections;
 public class PotionDoor : MonoBehaviour
 {
     public GameObject textGuide;
-    private float loadDelay = 2f;
+    public string sceneName;
+    private float loadDelay = 1f;
     private Color glowColor = Color.yellow;
 
     private Material mat;
@@ -49,7 +50,7 @@ public class PotionDoor : MonoBehaviour
     private IEnumerator LoadSceneAfterDelay()
     {
         yield return new WaitForSeconds(loadDelay);
-        SceneManager.LoadScene("GameplayScene");
+        SceneManager.LoadScene(sceneName);
     }
 
     private void OnDestroy() => Destroy(mat);

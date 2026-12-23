@@ -29,8 +29,8 @@ public class GameHandler : MonoBehaviour
 
     [Header("Cursor")]
     public bool cursorAlwaysFree = false;
-
-	void Awake(){
+    
+    void Awake(){
 		loadDelay = clickSound.length;
 	}
 
@@ -69,6 +69,7 @@ public class GameHandler : MonoBehaviour
             // }
         if (pauseMenu != null)
             pauseMenu.SetActive(false);
+
     }
 
     // Update is called once per frame

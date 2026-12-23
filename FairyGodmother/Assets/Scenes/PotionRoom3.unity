@@ -1814,7 +1814,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 35.113647, y: 21.166296, z: -601.1693, w: -60.16581}
+  m_margin: {x: 35.113647, y: 21.166296, z: -601.1693, w: -69.35674}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -3490,6 +3490,10 @@ PrefabInstance:
     - target: {fileID: 6980186552510742580, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
       propertyPath: m_Name
       value: PotionRoomEnv
+      objectReference: {fileID: 0}
+    - target: {fileID: 8214869687574908822, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
+      propertyPath: sceneName
+      value: garden3
       objectReference: {fileID: 0}
     - target: {fileID: 9197110421727185612, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
       propertyPath: m_Name

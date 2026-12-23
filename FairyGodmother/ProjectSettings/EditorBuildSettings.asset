@@ -12,9 +12,6 @@ EditorBuildSettings:
     path: Assets/Scenes/Credits.unity
     guid: 7a87bce5a0bded646a43db805e69d9bd
   - enabled: 1
-    path: Assets/Scenes/GameplayScene.unity
-    guid: 0609dd33c918c94469dfc068543608d0
-  - enabled: 1
     path: Assets/Scenes/LoseScene.unity
     guid: 3144fe09da8cf1148a44efd38bcd3538
   - enabled: 1
@@ -38,6 +35,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/PotionRoom3.unity
     guid: edef89ead0a5a7f48b27a923d9a58b28
+  - enabled: 1
+    path: Assets/Scenes/garden1.unity
+    guid: da720be08b8fc7945910203c291e4719
+  - enabled: 1
+    path: Assets/Scenes/garden2.unity
+    guid: 55e5917bd21881e4392898a91c588536
+  - enabled: 1
+    path: Assets/Scenes/garden3.unity
+    guid: a863967475401cc4fbee440037e0aff6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
