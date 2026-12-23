@@ -76,6 +76,7 @@ public class Level3Order : MonoBehaviour
 
         if (potionObject) potionObject.SetActive(false);
 
+
         if (GameHandler.platformerCompleted[levelIndex])
         {
             phase = Phase.Mixing;

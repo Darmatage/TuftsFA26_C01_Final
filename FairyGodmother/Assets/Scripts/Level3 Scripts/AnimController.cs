@@ -3,8 +3,8 @@ using UnityEngine;
 public class AnimController : MonoBehaviour
 {
     public Transform[] elements = new Transform[5];
-    public GameObject buttonJump;
-    public GameObject platformActivate;
+    //public GameObject buttonJump;
+    //public GameObject platformActivate;
 
     public Animator platformAnimator;
 
@@ -74,33 +74,33 @@ public class AnimController : MonoBehaviour
     {
         Debug.Log("Something entered: " + other.name);
 
-        if (other.transform == buttonJump.transform ||
-            other.transform.IsChildOf(buttonJump.transform))
-        {
-            nearJumpButton = true;
-            Debug.Log("Near jump button!");
-        }
+        // if (other.transform == buttonJump.transform ||
+        //     other.transform.IsChildOf(buttonJump.transform))
+        // {
+        //     nearJumpButton = true;
+        //     Debug.Log("Near jump button!");
+        // }
 
-        if (other.transform == platformActivate.transform ||
-            other.transform.IsChildOf(platformActivate.transform))
-        {
-            nearPlatformButton = true;
-            Debug.Log("Near platform button!");
-        }
+        // if (other.transform == platformActivate.transform ||
+        //     other.transform.IsChildOf(platformActivate.transform))
+        // {
+        //     nearPlatformButton = true;
+        //     Debug.Log("Near platform button!");
+        // }
     }
 
     void OnTriggerExit(Collider other)
     {
-        if (other.transform == buttonJump.transform ||
-            other.transform.IsChildOf(buttonJump.transform))
-        {
-            nearJumpButton = false;
-        }
+        // if (other.transform == buttonJump.transform ||
+        //     other.transform.IsChildOf(buttonJump.transform))
+        // {
+        //     nearJumpButton = false;
+        // }
 
-        if (other.transform == platformActivate.transform ||
-            other.transform.IsChildOf(platformActivate.transform))
-        {
-            nearPlatformButton = false;
-        }
+        // if (other.transform == platformActivate.transform ||
+        //     other.transform.IsChildOf(platformActivate.transform))
+        // {
+        //     nearPlatformButton = false;
+        // }
     }
 }

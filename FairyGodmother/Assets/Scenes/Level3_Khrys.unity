@@ -137,10 +137,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Level3Handler
   level3Object: {fileID: 1037409083}
+  level3ItemId: final pixie dust
   level3End: {fileID: 248895209}
   level3Text: {fileID: 790425302}
   item1text: {fileID: 585675164}
   item2text: {fileID: 1786491374}
+  item1id: sword
+  item2id: coffee
 --- !u!114 &19673339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -163,7 +166,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 19673335}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -9137,27 +9140,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalScale.x
-      value: 49.6
+      value: 67.75
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalScale.y
-      value: 26.5629
+      value: 36.282993
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalScale.z
-      value: 16.3168
+      value: 22.287563
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.3149414
+      value: 0.318
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.16979992
+      value: 0.27
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.04652977
+      value: 0.087
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 6f7c45ec7f35852429766ec137db42ca, type: 3}
       propertyPath: m_LocalRotation.w
@@ -9792,6 +9795,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameHandler
       objectReference: {fileID: 0}
+    - target: {fileID: 3625087638327553761, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 91d5f25f134ae7340ae2698e25ff909b, type: 3}
     - target: {fileID: 9071098074531157320, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
       propertyPath: m_LocalPosition.x
       value: -150.0956

@@ -5,13 +5,13 @@ using UnityEngine.EventSystems;
 public class Level3Handler : MonoBehaviour
 {
     public GameObject level3Object;
-    private string level3ItemId = "level3finish";
+    public string level3ItemId = "level3finish";
     public GameObject level3End;
     public GameObject level3Text;
     public GameObject item1text;
     public GameObject item2text;
-    private string item1id = "level3item1";
-    private string item2id = "level3item2";
+    public string item1id = "level3item1";
+    public string item2id = "level3item2";
 
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
