@@ -1294,8 +1294,6 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  buttonJump: {fileID: 0}
-  platformActivate: {fileID: 0}
   platformAnimator: {fileID: 0}
 --- !u!114 &363176701
 MonoBehaviour:
@@ -4262,6 +4260,10 @@ PrefabInstance:
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3861652527809293890, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4076625523997396638, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_AnchorMax.x
