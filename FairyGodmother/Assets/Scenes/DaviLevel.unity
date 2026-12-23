@@ -10328,6 +10328,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameHandler
       objectReference: {fileID: 0}
+    - target: {fileID: 3625087638327553761, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 91d5f25f134ae7340ae2698e25ff909b, type: 3}
     - target: {fileID: 9071098074531157320, guid: 8709dc07f77c4c7479a9327ca0ac3bcd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 297.04333
