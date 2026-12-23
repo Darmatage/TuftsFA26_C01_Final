@@ -487,7 +487,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cf6f0b6f503bec048ba4c0e0410f67cb, type: 3}
---- !u!1001 &464437995
+--- !u!1001 &482554368
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -495,55 +495,59 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 723578049476276909, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
-      propertyPath: m_Name
-      value: Ground (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.06376916
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.91
+      value: 3.7
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.049999952
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071067
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0.7071068
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 922c5d938c761d9418a6b3034b237773, type: 2}
+    - target: {fileID: 919132149155446097, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_Name
+      value: potion_table_roof
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: 7fd718354970481499aa654a2babde47, type: 3}
 --- !u!1 &484476463
 GameObject:
   m_ObjectHideFlags: 0
@@ -1915,7 +1919,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -630.367, w: -78.4571}
+  m_margin: {x: 35.113647, y: 21.166296, z: -601.1693, w: -60.16581}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1952,6 +1956,10 @@ PrefabInstance:
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3861652527809293890, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4076625523997396638, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_AnchorMax.x
@@ -2028,6 +2036,10 @@ PrefabInstance:
     - target: {fileID: 5612960066340613785, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6557322410930217783, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 150
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3069,12 +3081,11 @@ MonoBehaviour:
     on me as a child by an evil fairy\u2026 if I can\u2019t find something soon,
     my whole kingdom will fall asleep. And to make matters worse, a dragon approaches
     my castle from the east! Is there anything you can do? "
-  - 'ITEMS: Awake potion (coffee beans, pixie dust), sword'
+  - Items to collect are awake potion (coffee beans, pixie dust), sword
   - Hurry, I don't have all day!
-  - Gotcha!
   finishDialogue: "Wow, I\u2019m feeling more awake already! Now all that\u2019s
     left to do is battle the dragon! "
-  skipToMixing: 0
+  skipToMixing: 1
 --- !u!65 &1738717100
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3608,7 +3619,6 @@ SceneRoots:
   - {fileID: 442762912}
   - {fileID: 1210924036}
   - {fileID: 1283232563}
-  - {fileID: 464437995}
   - {fileID: 729283182}
   - {fileID: 1484779493}
   - {fileID: 2068297284}
@@ -3619,3 +3629,4 @@ SceneRoots:
   - {fileID: 1812393358}
   - {fileID: 1738717101}
   - {fileID: 70841779}
+  - {fileID: 482554368}

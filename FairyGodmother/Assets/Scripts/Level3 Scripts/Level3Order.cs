@@ -32,8 +32,7 @@ public class Level3Order : MonoBehaviour
     {
         "Is the Fairy Godmother home? I need her help! Oh, it is just you. Well, I do not have much time, I need to find a way to get to the ball tonight! My sisters have ripped up my dress and I have nothing to wear and no way to get there! Can you help me?",
         "ITEMS: Dress, pumpkin, glass slipper",
-        "Hurry, I don't have all day!",
-        "Gotcha!"
+        "Hurry, I don't have all day!"
     };
     public string finishDialogue = "The potion is ready! Thank you so much! Press T to continue.";
 
@@ -190,6 +189,8 @@ public class Level3Order : MonoBehaviour
         pressTtext.SetActive(false);
         textObject.SetActive(false);
         clickIngGO.SetActive(true);
+        guideText.SetActive(true);
+        guideText.GetComponentInChildren<TMP_Text>().text = "Left click on the item to use it!";
         //dialogueText.text = "Click the ingredients in your inventory to add them!";
         //UpdateMixStatus();
 
@@ -224,6 +225,7 @@ public class Level3Order : MonoBehaviour
     void FinishMixing()
     {
         mixingActive = false;
+        guideText.SetActive(false);
         phase = Phase.Done;
 
         if (potionObject) potionObject.SetActive(true);

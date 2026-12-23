@@ -723,6 +723,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ground (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 723578049476276909, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2374792866714532223, guid: 97f66985a3e1a6349a79c35c41362627, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2114,7 +2118,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -630.367, w: -78.4571}
+  m_margin: {x: 49.96084, y: 28.29078, z: -599.8403, w: -57.708313}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2151,6 +2155,10 @@ PrefabInstance:
     - target: {fileID: 3819823706246099634, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3861652527809293890, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4076625523997396638, guid: dd02f37f7eabbe940ba1e572ff446ced, type: 3}
       propertyPath: m_AnchorMax.x
@@ -2608,6 +2616,72 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1217783356}
   m_CullTransparentMesh: 1
+--- !u!1001 &1241484483
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4480060330899041022}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.6780508
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.1596
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.22084
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 922c5d938c761d9418a6b3034b237773, type: 2}
+    - target: {fileID: 919132149155446097, guid: 7fd718354970481499aa654a2babde47, type: 3}
+      propertyPath: m_Name
+      value: potion_table_roof
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7fd718354970481499aa654a2babde47, type: 3}
+--- !u!4 &1241484484 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7fd718354970481499aa654a2babde47, type: 3}
+  m_PrefabInstance: {fileID: 1241484483}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1281963835
 GameObject:
   m_ObjectHideFlags: 0
@@ -2660,9 +2734,8 @@ MonoBehaviour:
     not have much time, I need to find a way to get to the ball tonight! My sisters
     have ripped up my dress and I have nothing to wear and no way to get there! Can
     you help me?
-  - 'ITEMS: Dress, pumpkin, glass slipper'
+  - The items you need are dress, pumpkin, glass slipper
   - Hurry, I don't have all day!
-  - Gotcha!
   finishDialogue: 'Oh thank you, these will be perfect! I must hurry now to get to
     the ball! '
   skipToMixing: 0
@@ -3647,7 +3720,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 348186000105423550, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1241484484}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2645939886953341057, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
       insertIndex: -1
@@ -3659,6 +3735,11 @@ PrefabInstance:
 --- !u!1 &4480060330899041021 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9197110421727185612, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
+  m_PrefabInstance: {fileID: 4480060330899041020}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4480060330899041022 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 348186000105423550, guid: 1635b18ff3da6b04b82364573590db10, type: 3}
   m_PrefabInstance: {fileID: 4480060330899041020}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
